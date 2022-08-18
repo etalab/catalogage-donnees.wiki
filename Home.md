@@ -1,0 +1,1 @@
+Bienvenue sur le wiki de [l'outil de catalogage de données](https://github.com/etalab/catalogage-donnees) développé par la DINUM à destination des ministères.
