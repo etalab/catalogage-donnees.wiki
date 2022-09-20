@@ -58,6 +58,6 @@ Certains champs du schéma commun sont obligatoires, d'autres facultatifs.
 
 Processus en cours de définition cf. [#343](https://github.com/etalab/catalogage-donnees/issues/343).
 
-# Quelle est l'équipe derrière catalogue.data.gouv.fr
+# Quelle est l'équipe derrière catalogue.data.gouv.fr ?
 
 catalogue.data.gouv.fr est un service porté par l'équipe data.gouv.fr au sein d'Etalab. Vous pouvez contacter [Mario Restuccia](mailto:mario.restuccia@data.gouv.fr) ou [Johan Richer](mailto:johan.richer@etalab.club) pour toutes autres questions.
