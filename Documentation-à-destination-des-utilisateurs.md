@@ -9,7 +9,8 @@ Dans le contexte de catalogue.data.gouv.fr, un "catalogue" est une liste de jeux
 Les "jeux de données" catalogués sont le plus souvent des fichiers tabulaires (XLS, XLSX, CSV...) mais peuvent aussi prendre la forme de bases de données ou d'API, voire, dans certains cas, de sites web.
 
 # Comment se connecter à catalogue.data.gouv.fr ?
-Vous pouvez utiliser catalogue.data.gouv.fr si vous faites partie d'une [organisation déjà présente sur le service](#quelles-sont-les-organisations-d%C3%A9j%C3%A0-pr%C3%A9sentes-sur-cataloguedatagouvfr-). Si votre organisation n'est pas enregistrée, vous pouvez en faire la demande auprès de nos équipes en envoyant un email motivé ici. [mail à venir](#)
+
+Vous pouvez utiliser catalogue.data.gouv.fr si vous faites partie d'une [organisation déjà présente sur le service](#quelles-sont-les-organisations-d%C3%A9j%C3%A0-pr%C3%A9sentes-sur-cataloguedatagouvfr-). Sinon, vous pouvez [demander qu'elle soit ajoutée](#comment-inscrire-mon-organisation-sur-cataloguedatagouvfr-).
 
 Si votre organisation est enregistrée, vous devez d'abord créer un compte utilisateur sur Mon Compte Pro afin de vous connecter et d'utiliser catalogue.data.gouv.fr, en cliquant sur le bouton "S'identifier avec Mon Compte Pro" sur la page d'accueil.
 
@@ -20,6 +21,7 @@ Une fois connecté, vous pourrez parcourir les catalogues des organisations pré
 <img width="624" src="https://user-images.githubusercontent.com/25462034/190984223-1dfb287e-ae73-469d-801f-bc2169508e2e.png">
 
 ### Mon compte pro
+
 [Mon Compte Pro](https://moncomptepro.beta.gouv.fr/) est un service de l'Etat qui vous authentifie de façon sécurisée et qui vérifie que vous faites bien partie de l'organisation que vous avez déclarée, sans nous partager vos informations personnelles. Ainsi, grâce à Mon Compte Pro, vous pourrez très rapidement commencer à utiliser catalogue.data.gouv.fr sans passer par une étape supplémentaire de validation ou être invité par un autre membre de votre organisation.
 
 # Comment inscrire mon organisation sur catalogue.data.gouv.fr ?
