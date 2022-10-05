@@ -1,6 +1,8 @@
 # Qu'est-ce que catalogue.data.gouv.fr ?
 
-catalogue.data.gouv.fr est un service en ligne permettant à des organisations de créer, gérer et ouvrir leurs catalogues de jeux de données.
+catalogue.data.gouv.fr est un service en ligne qui permet à des organisations de créer, gérer et ouvrir leurs catalogues de jeux de données.
+
+Il est porté par le pôle Recensement des données publiques et accompagnement de l’ouverture au sein d'[Etalab](https://etalab.gouv.fr/).
 
 ### Qu'est-ce qu'un catalogue ?
 
@@ -26,9 +28,9 @@ Une fois connecté, vous pourrez parcourir les catalogues des organisations pré
 
 # Comment inscrire mon organisation sur catalogue.data.gouv.fr ?
 
-Pour l'instant, les organisations éligibles à rejoindre catalogue.data.gouv.fr sont toutes les administrations centrales (ministères, opérateurs...), au service notamment de [leur stratégie en matière de politique de la donnée](https://www.etalab.gouv.fr/politique-de-la-donnee-des-algorithmes-et-des-codes-sources-15-strategies-ministerielles-et-500-actions-pour-accelerer/).
+Pour l'instant, les organisations éligibles à rejoindre catalogue.data.gouv.fr sont toutes les administrations centrales (ministères, services déconcentrés...) ainsi que les opérateurs sous leur tutelle, au service notamment de [leur stratégie en matière de politique de la donnée](https://www.etalab.gouv.fr/politique-de-la-donnee-des-algorithmes-et-des-codes-sources-15-strategies-ministerielles-et-500-actions-pour-accelerer/).
 
-Si souhaitez que votre organisation (par exemple un ministère ou un opérateur sous tutelle d'un ministère) soit présente sur catalogue.data.gouv.fr, vous pouvez demander son ajout en suivant [ce guide](https://github.com/etalab/catalogage-donnees-config#ajouter-une-organisation) ou en [contactant l'équipe (mail à venir)](#).
+Si souhaitez que votre organisation (par exemple un ministère ou un opérateur sous tutelle d'un ministère) soit présente sur catalogue.data.gouv.fr, vous pouvez demander son ajout en suivant [ce guide](https://github.com/etalab/catalogage-donnees-config#ajouter-une-organisation) ou en [contactant l'équipe](mailto:catalogue@data.gouv.fr).
 
 # Quelles sont les organisations déjà présentes sur catalogue.data.gouv.fr ?
 
@@ -60,6 +62,10 @@ Certains champs du schéma commun sont obligatoires, d'autres facultatifs.
 
 Processus en cours de définition cf. [#343](https://github.com/etalab/catalogage-donnees/issues/343).
 
-# Quelle est l'équipe derrière catalogue.data.gouv.fr ?
+# Comment contacter l'équipe de catalogue.data.gouv.fr ?
 
-catalogue.data.gouv.fr est un service porté par l'équipe data.gouv.fr au sein d'Etalab. Vous pouvez contacter [Mario Restuccia](mailto:mario.restuccia@data.gouv.fr) ou [Johan Richer](mailto:johan.richer@etalab.club) pour toutes autres questions.
+
+
+Pour toute demande, [vous pouvez contacter l'équipe par email](mailto:catalogue@data.gouv.fr).
+
+ Vous pouvez contacter [Mario Restuccia](mailto:mario.restuccia@data.gouv.fr) ou [Johan Richer](mailto:johan.richer@etalab.club) pour toutes autres questions.
