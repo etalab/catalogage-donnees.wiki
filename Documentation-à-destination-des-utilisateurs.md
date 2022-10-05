@@ -30,7 +30,7 @@ Une fois connecté, vous pourrez parcourir les catalogues des organisations pré
 
 # Comment inscrire mon organisation sur catalogue.data.gouv.fr ?
 
-Pour l'instant, les organisations éligibles à rejoindre catalogue.data.gouv.fr sont toutes les administrations centrales (ministères, services déconcentrés...) ainsi que les opérateurs sous leur tutelle, au service notamment de [leur stratégie en matière de politique de la donnée](https://www.etalab.gouv.fr/politique-de-la-donnee-des-algorithmes-et-des-codes-sources-15-strategies-ministerielles-et-500-actions-pour-accelerer/).
+Toutes les administrations centrales (ministères, services déconcentrés...) ainsi que les opérateurs sous leur tutelle peuvent s'inscrire sur catalogue.data.gouv.fr, au service notamment de [leur stratégie en matière de politique de la donnée](https://www.etalab.gouv.fr/politique-de-la-donnee-des-algorithmes-et-des-codes-sources-15-strategies-ministerielles-et-500-actions-pour-accelerer/).
 
 Si souhaitez que votre organisation (par exemple un ministère ou un opérateur sous tutelle d'un ministère) soit présente sur catalogue.data.gouv.fr, vous pouvez demander son ajout en suivant [ce guide](https://github.com/etalab/catalogage-donnees-config#ajouter-une-organisation) ou en [contactant l'équipe](mailto:catalogue@data.gouv.fr).
 
@@ -66,8 +66,4 @@ Processus en cours de définition cf. [#343](https://github.com/etalab/catalogag
 
 # Comment contacter l'équipe de catalogue.data.gouv.fr ?
 
-
-
 Pour toute demande, [vous pouvez contacter l'équipe par email](mailto:catalogue@data.gouv.fr).
-
- Vous pouvez contacter [Mario Restuccia](mailto:mario.restuccia@data.gouv.fr) ou [Johan Richer](mailto:johan.richer@etalab.club) pour toutes autres questions.
