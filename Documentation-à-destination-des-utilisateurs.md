@@ -6,9 +6,11 @@ Il est porté par le pôle Recensement des données publiques et accompagnement 
 
 ### Qu'est-ce qu'un catalogue ?
 
-Dans le contexte de catalogue.data.gouv.fr, un "catalogue" est une liste de jeux de données et leurs métadonnées, c'est à dire des informations qui les décrivent (titre, description, mots-clés, date de publication, etc.). Le contenu des jeux de données lui-même, qui n'est pas stocké ni diffusé par catalogue.data.gouv.fr, a vocation s'il s'agit d'un [document administratif communicable](https://guides.etalab.gouv.fr/juridique/opendata/) à être ouvert sur [data.gouv.fr](https://www.data.gouv.fr/).
+Dans le contexte de catalogue.data.gouv.fr, un "catalogue" est une liste de jeux de données et leurs métadonnées, c'est à dire des informations qui les décrivent (titre, description, mots-clés, date de publication, etc.).
 
 Les "jeux de données" catalogués sont le plus souvent des fichiers tabulaires (XLS, XLSX, CSV...) mais peuvent aussi prendre la forme de bases de données ou d'API, voire, dans certains cas, de sites web.
+
+Le contenu des jeux de données lui-même, qui n'est pas stocké ni diffusé par catalogue.data.gouv.fr, a vocation, s'il s'agit d'un [document administratif communicable](https://guides.etalab.gouv.fr/juridique/opendata/), à être ouvert sur [data.gouv.fr](https://www.data.gouv.fr/).
 
 # Comment se connecter à catalogue.data.gouv.fr ?
 
