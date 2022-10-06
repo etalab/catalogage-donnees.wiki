@@ -28,7 +28,7 @@ Une fois connecté, vous pourrez parcourir les catalogues des organisations pré
 
 [Mon Compte Pro](https://moncomptepro.beta.gouv.fr/) est un service de l'Etat qui vous authentifie de façon sécurisée et qui vérifie que vous faites bien partie de l'organisation que vous avez déclarée, sans nous partager vos informations personnelles. Ainsi, grâce à Mon Compte Pro, vous pourrez très rapidement commencer à utiliser catalogue.data.gouv.fr sans passer par une étape supplémentaire de validation ou être invité par un autre membre de votre organisation.
 
-# Comment inscrire mon organisation sur catalogue.data.gouv.fr ?
+# Comment enregistrer une organisation sur catalogue.data.gouv.fr ?
 
 Toutes les administrations centrales (ministères, services déconcentrés...) ainsi que les opérateurs sous leur tutelle peuvent s'inscrire sur catalogue.data.gouv.fr, au service notamment de [leur stratégie en matière de politique de la donnée](https://www.etalab.gouv.fr/politique-de-la-donnee-des-algorithmes-et-des-codes-sources-15-strategies-ministerielles-et-500-actions-pour-accelerer/).
 
