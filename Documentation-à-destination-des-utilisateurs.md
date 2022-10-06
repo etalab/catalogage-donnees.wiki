@@ -32,7 +32,7 @@ Une fois connecté, vous pourrez parcourir les catalogues des organisations pré
 
 Toutes les administrations centrales (ministères, services déconcentrés...) ainsi que les opérateurs sous leur tutelle peuvent s'inscrire sur catalogue.data.gouv.fr, au service notamment de [leur stratégie en matière de politique de la donnée](https://www.etalab.gouv.fr/politique-de-la-donnee-des-algorithmes-et-des-codes-sources-15-strategies-ministerielles-et-500-actions-pour-accelerer/).
 
-Si souhaitez que votre organisation (par exemple un ministère ou un opérateur sous tutelle d'un ministère) soit présente sur catalogue.data.gouv.fr, vous pouvez demander son ajout en suivant [ce guide](#comment-enregistrer-une-organisation-sur-cataloguedatagouvfr-) ou en [contactant l'équipe](mailto:catalogue@data.gouv.fr).
+Si souhaitez que votre organisation (par exemple un ministère ou un opérateur sous tutelle d'un ministère) soit présente sur catalogue.data.gouv.fr, vous pouvez demander son ajout en suivant [ce guide](https://github.com/etalab/catalogage-donnees-config#ajouter-une-organisation) ou en [contactant l'équipe](mailto:catalogue@data.gouv.fr).
 
 # Quelles sont les organisations déjà présentes sur catalogue.data.gouv.fr ?
 
