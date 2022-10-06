@@ -14,7 +14,7 @@ Le contenu des jeux de données lui-même, qui n'est pas stocké ni diffusé par
 
 # Comment se connecter à catalogue.data.gouv.fr ?
 
-Vous pouvez utiliser catalogue.data.gouv.fr si vous faites partie d'une [organisation déjà présente sur le service](#quelles-sont-les-organisations-d%C3%A9j%C3%A0-pr%C3%A9sentes-sur-cataloguedatagouvfr-). Sinon, vous pouvez [demander qu'elle soit ajoutée](#comment-inscrire-mon-organisation-sur-cataloguedatagouvfr-).
+Vous pouvez utiliser catalogue.data.gouv.fr si vous faites partie d'une [organisation déjà présente sur le service](#quelles-sont-les-organisations-d%C3%A9j%C3%A0-pr%C3%A9sentes-sur-cataloguedatagouvfr-). Sinon, vous pouvez [demander qu'elle soit ajoutée](#comment-enregistrer-une-organisation-sur-cataloguedatagouvfr-).
 
 Si votre organisation est enregistrée, vous devez d'abord créer un compte utilisateur sur Mon Compte Pro afin de vous connecter et d'utiliser catalogue.data.gouv.fr, en cliquant sur le bouton "S'identifier avec Mon Compte Pro" sur la page d'accueil.
 
