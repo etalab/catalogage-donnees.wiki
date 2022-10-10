@@ -22,7 +22,7 @@ Le numéro SIRET de votre organisation vous sera demandé par Mon Compte Pro. Si
 
 Une fois connecté, vous pourrez parcourir les catalogues des organisations présentes sur catalogue.data.gouv.fr et contribuer au catalogue de votre organisation.
 
-<img width="624" src="https://user-images.githubusercontent.com/25462034/190984223-1dfb287e-ae73-469d-801f-bc2169508e2e.png">
+![194910240-6c8845dd-a592-4434-899c-9eff450cddff](https://user-images.githubusercontent.com/10212787/194912268-2809405f-d362-4c85-8086-cbec4192c439.svg)
 
 ### Mon compte pro
 
