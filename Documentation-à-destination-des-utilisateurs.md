@@ -34,11 +34,6 @@ Tous les ministères et administrations centrales, ainsi que les services décon
 
 Si souhaitez que votre organisation (par exemple un ministère ou un opérateur sous tutelle d'un ministère) soit présente sur catalogue.data.gouv.fr, vous pouvez demander qu'elle soit enregistrée en suivant [ce guide](https://github.com/etalab/catalogage-donnees-config#enregistrer-une-organisation) ou en [contactant l'équipe](mailto:catalogue@data.gouv.fr).
 
-# Quelles sont les organisations déjà présentes sur catalogue.data.gouv.fr ?
-
-* Ministère de la Culture
-* Direction interministérielle du numérique (DINUM)
-
 # Comment activer un catalogue sur catalogue.data.gouv.fr ?
 
 Sur catalogue.data.gouv.fr, chaque catalogue appartient à une organisation et une organisation ne peut avoir qu'un seul catalogue.
