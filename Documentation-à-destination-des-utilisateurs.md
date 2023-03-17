@@ -60,8 +60,6 @@ Certains champs du schéma commun sont obligatoires, d'autres facultatifs.
 
 Il est possible d'ajouter des "champs complémentaires" définis dans un schéma qui vous est propre. Votre schéma doit être décidé au moment de [l'activation de votre catalogue](#comment-activer-un-catalogue-sur-cataloguedatagouvfr-).
 
-![image](https://user-images.githubusercontent.com/10212787/225906044-7ebc3845-69b6-4baf-81cf-20fbec9874c8.png)
-
 # Comment importer un catalogue préexistant sur catalogue.data.gouv.fr ?
 
 Processus en cours de définition cf. [#343](https://github.com/etalab/catalogage-donnees/issues/343).
